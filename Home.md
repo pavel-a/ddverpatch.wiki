@@ -11,3 +11,7 @@ Besides of updating details in the version info or create a new complete version
 This utility was first published on [CodeProject](http://www.codeproject.com/Articles/37133/Simple-Version-Resource-Tool-for-Windows).
 
 These days Visual Studio has resource editing for free, so it is no really needed; but we'll keep it here just in case. 
+
+**Thanks**
+
+Thanks go to reviewers and contributors on [Codeplex](https://ddverpatch.codeplex.com/team/view).
