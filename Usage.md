@@ -13,8 +13,8 @@ It can also add or replace Win32 (native) resources, and do some other modificat
     verpatch filename [version] [/options] 
 
 Where
- *  filename : any Windows PE file (exe, dll, sys, ocx...) that can have a version resource
- * version : one to four decimal numbers, separated by dots, ex.: 1.2.3.4
+ * filename : any Windows PE file (exe, dll, sys, ocx...) that can have a version resource
+ * version : one to four decimal numbers, separated by dots, ex.: 1.2.3.4 <br>
    Additional text can follow the numbers; see examples below. Ex.: "1.2.3.4 extra text"
 
 Verpatch sets ERRORLEVEL 0 on success, otherwise errorlevel is non-zero.
@@ -33,8 +33,8 @@ Verpatch modifies files in place, so please make copies of precious files.
 
 /sc "comment" - add or replace Comments string (shortcut for /s Comments "comment")
 
-/pv <version>   - specify the Product version
-    where <version> arg has same form as the file version (1.2.3.4 or "1.2.3.4 text")
+/pv \<version\>   - specify the Product version
+    where \<version\> arg has same form as the file version (1.2.3.4 or "1.2.3.4 text")
 
 /high - when less than 4 version numbers, these are major numbers. By default, less than 4 numbers are minor numbers.
 
@@ -43,9 +43,9 @@ Verpatch modifies files in place, so please make copies of precious files.
 
 /fn - preserves Original filename, Internal name in the existing version resource of the file.
 
-/langid <number> - language id for new version resource.
-     Use with /va. Default is Language Neutral.
-     <number> is combination of primary and sub-language IDs. ENU is 1033 or 0x409.
+/langid \<number\> - language id for new version resource.<br>
+     Use with /va. Default is Language Neutral.<br>
+     \<number\> is combination of primary and sub-language IDs. ENU is 1033 or 0x409.
 
 /vft2 num - specify driver subtype (VFT2_xxx value, see winver.h)
      The application type (VFT_xxx) is retained from the existing version resource of the file,
@@ -85,10 +85,8 @@ Verpatch modifies files in place, so please make copies of precious files.
     - same as previous, with additional text in the version argument.
         - Product version is also fully specified
 
-    verpatch d:\foo.dll "1.2.33.44" /va /s description "foo.dll" 
-     /s company "My Company" /s copyright "(c) 2009"
-   - creates or replaces version resource to foo.dll, with several string values.
-     ( all options should be one line)
+    verpatch d:\foo.dll "1.2.33.44" /va /s description "foo.dll" /s company "My Company" /s copyright "(c) 2009"
+    - creates or replaces version resource to foo.dll, with several string values
 
     verpatch d:\foo.dll /vo /xi 
     - dumps the version resource in RC format, does not update the file.
