@@ -14,4 +14,4 @@ These days Visual C++ has resource editor for free, so it is no really needed; b
 
 **Thanks**
 
-Thanks go to reviewers and contributors on [Codeplex](https://ddverpatch.codeplex.com/team/view).
+Thanks go to reviewers and contributors on CodeProject and [Codeplex](https://ddverpatch.codeplex.com/team/view).
