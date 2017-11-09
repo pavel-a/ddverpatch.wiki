@@ -10,7 +10,7 @@ We prefer to link statically with the runtime library rather than use runtime DL
 
 *UAC note*: Verpatch does not require any administrator rights and may not work correctly if run elevated. 
 
-The original source for [CodeProject article[(http://www.codeproject.com/KB/install/VerPatch.aspx) demonstrates use of the UpdateResource API and imagehlp.dll.
+The original source for [CodeProject article](http://www.codeproject.com/KB/install/VerPatch.aspx) demonstrates use of the UpdateResource API and imagehlp.dll.
 It does not demonstrate a good use of C++, good coding style or anything else.
 
 # Hacking
