@@ -12,8 +12,8 @@ Attribute names are not case sensitive.
 |FileVersion    |    File Version | | (*1`) |
 |InternalName |               Internal Name      |           title |
 |                     |    Language | | (*2) |
-|LegalCopyright |     Copyright  |                   copyright, (c) | (E) |
-|LegalTrademarks |     Legal Trademarks   |           tm, (tm) | (E) |
+|LegalCopyright |     Copyright  |                   copyright, @(c)@ | (E) |
+|LegalTrademarks |     Legal Trademarks   |           tm, @(tm)@ | (E) |
 |OriginalFilename  |     Original File Name |  |
 |ProductName      |      Product Name       |      product |
 |ProductVersion    |   Product Version       |       pv, productversion, productver, prodver | (*1) |
